@@ -1,0 +1,8 @@
+streamlit
+pandas
+sqlalchemy
+requests
+langchain
+langchain-groq
+langchain-core
+plotly
